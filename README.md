@@ -10,12 +10,12 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
   <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/rust-1.70%2B-orange.svg" alt="Rust"></a>
-  <a href="https://github.com/paiml/pmat"><img src="https://img.shields.io/badge/pmat_repo--score-A%2B_(95%2F100)-success.svg" alt="Grade: A+"></a>
-  <a href="https://github.com/paiml/pmat"><img src="https://img.shields.io/badge/TDG-94.1%2F100_(A)-brightgreen.svg" alt="TDG Score"></a>
+  <a href="https://github.com/paiml/paiml-mcp-agent-toolkit"><img src="https://img.shields.io/badge/pmat_repo--score-A%2B_(95%2F100)-success.svg" alt="Grade: A+"></a>
+  <a href="https://github.com/paiml/paiml-mcp-agent-toolkit"><img src="https://img.shields.io/badge/TDG-94.1%2F100_(A)-brightgreen.svg" alt="TDG Score"></a>
   <a href="https://github.com/paiml/organizational-intelligence-plugin"><img src="https://img.shields.io/badge/tests-472_passing-brightgreen.svg" alt="Tests"></a>
 </p>
 
-A plugin for [pmat](https://github.com/paiml/pmat) that analyzes GitHub organizations to detect defect patterns, measure code quality, and generate actionable intelligence for software development teams.
+A plugin for [pmat](https://github.com/paiml/paiml-mcp-agent-toolkit) that analyzes GitHub organizations to detect defect patterns, measure code quality, and generate actionable intelligence for software development teams.
 
 ## Table of Contents
 
@@ -67,7 +67,6 @@ Organizational Intelligence Plugin (OIP) mines Git history and integrates with p
 - Tarantula SBFL fault localization for test failures
 - SZZ bug-introducing commit analysis
 - Historical quality trend tracking
-- See: [pmat Demo/Book Scoring Spec](https://github.com/paiml/paiml-mcp-agent-toolkit/blob/master/docs/specifications/demo-and-book-scoring.md)
 
 ### Toyota Way Principles
 
@@ -84,7 +83,7 @@ This tool is built following Toyota Production System principles:
 
 - Rust 1.70 or higher
 - Git
-- [pmat](https://github.com/paiml/pmat) (optional, for TDG integration)
+- [pmat](https://github.com/paiml/paiml-mcp-agent-toolkit) (optional, for TDG integration)
 - GitHub Personal Access Token (for higher rate limits)
 
 ### From Source
@@ -310,8 +309,6 @@ szz_analysis = true              # Enable bug origin tracing
 trend_tracking = true            # Enable historical analysis
 ```
 
-See the [Demo/Book Scoring Specification](https://github.com/paiml/paiml-mcp-agent-toolkit/blob/master/docs/specifications/demo-and-book-scoring.md) for full details.
-
 ## Configuration
 
 ### Makefile Targets
@@ -447,7 +444,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - Built following Toyota Production System principles
 - Inspired by empirical software engineering research
-- Integrates with [pmat](https://github.com/paiml/pmat) for quality analysis
+- Integrates with [pmat](https://github.com/paiml/paiml-mcp-agent-toolkit) for quality analysis
 - Uses [octocrab](https://github.com/XAMPPRocky/octocrab) for GitHub API
 - Uses [git2-rs](https://github.com/rust-lang/git2-rs) for Git operations
 
